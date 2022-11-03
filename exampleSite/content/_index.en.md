@@ -5,7 +5,7 @@ title: The Home Page
 We are demonstrating a formspree form.
 
 
-{{ formspree mjvzajgz }}
+{{< formspree mjvzajgz >}}
 
 ```html
 <label>Your email:
@@ -18,4 +18,4 @@ We are demonstrating a formspree form.
  <button type="submit">Send</button>
 ```
 
-{{ /formspree }}
+{{< /formspree >}}

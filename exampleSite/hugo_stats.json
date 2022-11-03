@@ -3,18 +3,23 @@
     "tags": [
       "a",
       "article",
-      "figure",
+      "button",
+      "div",
+      "form",
       "h1",
       "header",
       "html",
-      "img",
-      "link",
+      "input",
+      "label",
       "meta",
       "p",
+      "pre",
+      "script",
+      "textarea",
       "title"
     ],
     "classes": [
-      "center",
+      "highlight",
       "title"
     ],
     "ids": null

@@ -1,1 +1,6 @@
-{{ .Inner }}
+<form
+  action="https://formspree.io/f/{{ .Get 0 }}"
+  method="POST"
+>
+{{ .Inner | replaceRE "^\\s*```(html|)\\s+|\\s*```\\s*$" "" | safeHTML }}
+</form>

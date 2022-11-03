@@ -4,7 +4,4 @@ go 1.19
 
 replace github.com/faetools/module-formspree => ../
 
-require (
-	github.com/faetools/module-css-bundler v0.0.0-20221101222854-96233dc8de63 // indirect
-	github.com/faetools/module-formspree v0.0.0-20221102114251-3345df85d550 // indirect
-)
+require github.com/faetools/module-formspree v0.0.0-20221103183425-a29a435c7031 // indirect
