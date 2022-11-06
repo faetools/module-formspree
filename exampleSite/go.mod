@@ -2,6 +2,6 @@ module github.com/faetools/module-formspree/exampleSite
 
 go 1.19
 
-replace github.com/faetools/module-formspree => ../
+replace github.com/faetools/module-formspree/ => ../
 
-require github.com/faetools/module-formspree v0.0.0-20221103183425-a29a435c7031 // indirect
+require github.com/faetools/module-formspree v0.0.0-20221106160136-26b017a63133 // indirect

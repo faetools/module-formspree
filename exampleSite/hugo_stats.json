@@ -7,21 +7,28 @@
       "div",
       "form",
       "h1",
+      "head",
       "header",
       "html",
       "input",
       "label",
+      "link",
       "meta",
       "p",
-      "pre",
       "script",
       "textarea",
       "title"
     ],
     "classes": [
-      "highlight",
+      "button",
+      "email",
+      "text",
       "title"
     ],
-    "ids": null
+    "ids": [
+      "email",
+      "message",
+      "name"
+    ]
   }
 }

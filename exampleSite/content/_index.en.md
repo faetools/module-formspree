@@ -19,3 +19,7 @@ We are demonstrating a formspree form.
 ```
 
 {{< /formspree >}}
+
+A default form:
+
+{{< formspree mbjbpnll />}}
