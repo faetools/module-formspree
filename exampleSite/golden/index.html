@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<head>
+	<html lang="en">
+		<title>The Home Page | Example Formspree Site</title>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<meta name="generator" content="Hugo {version}">
+</head>
+	<header>
+			<a href="https://example.org/" class="title">Example Formspree Site</a>
+	</header>
+	<article>
+		<header><h1>The home page</h1></header>
+		<p>We are demonstrating a formspree form.</p>
+<form
+	action="https://formspree.io/f/mjvzajgz"
+	method="POST"
+>
+	<input type="hidden" name="page" value="https://example.org/">
+	<input type="text" name="_gotcha" style="display:none">
+		<label>Your email:
+    <input type="email" name="email">
+ </label>
+ <label>Your message:
+    <textarea name="message"></textarea>
+ </label>
+ <button type="submit">Send</button>
+</form>
+<p>A default form:</p>
+<form
+	action="https://formspree.io/f/mbjbpnll"
+	method="POST"
+>
+	<input type="hidden" name="page" value="https://example.org/">
+	<input type="text" name="_gotcha" style="display:none">
+		<div>
+			<input
+				class="text" type="text"
+				name="name" id="name"
+				placeholder="Your Name"
+				autocomplete="given-name"
+				title="How should we address you?"
+			/>
+		</div>
+		<div>
+			<input
+				class="email" type="email"
+				name="email" id="email"
+				placeholder="Your Email"
+				autocomplete="email"
+				title="Please let us know how we can get back to you."
+				required
+			/>
+		</div>
+		<div>
+			<textarea
+				name="message" id="message"
+				cols="100" rows="5"
+				placeholder="Let us know what you think"
+				title="What would you like to tell us?"
+				required
+			></textarea>
+		</div>
+		<input
+			class="button" type="submit"
+			value="Send"
+		/>
+</form>
+	</article>
+</html>

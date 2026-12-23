@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>The Home Page on Example Formspree Site</title>
+		<link>https://example.org/</link>
+		<description>Recent content in The Home Page on Example Formspree Site</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+			<atom:link href="https://example.org/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title></title>
+				<link>https://example.org/a-form/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://example.org/a-form/</guid>
+				<description>&lt;p&gt;A slightly changed default form.&lt;/p&gt;&#xA;&lt;form&#xA;&#x9;action=&#34;https://formspree.io/f/mbjbpnll&#34;&#xA;&#x9;method=&#34;POST&#34;&#xA;&gt;&#xA;&#xA;&#x9;&#xA;&#x9;&lt;input type=&#34;hidden&#34; name=&#34;page&#34; value=&#34;https://example.org/a-form/&#34;&gt;&#xA;&#xA;&#x9;&#xA;&#x9;&#xA;&#xA;&#x9;&#xA;&#x9;&lt;input type=&#34;text&#34; name=&#34;_gotcha&#34; style=&#34;display:none&#34;&gt;&#xA;&#xA;&#x9;&#xA;&#x9;&#x9;&#xA;&#xA;&#x9;&#x9;&lt;div&gt;&#xA;&#x9;&#x9;&#x9;&#xA;&#x9;&#x9;&#x9;&lt;input&#xA;&#x9;&#x9;&#x9;&#x9;class=&#34;text&#34; type=&#34;text&#34;&#xA;&#x9;&#x9;&#x9;&#x9;name=&#34;name&#34; id=&#34;name&#34;&#xA;&#x9;&#x9;&#x9;&#x9;placeholder=&#34;Your Name&#34;&#xA;&#x9;&#x9;&#x9;&#x9;autocomplete=&#34;given-name&#34;&#xA;&#x9;&#x9;&#x9;&#x9;title=&#34;How should we address you?&#34;&#xA;&#x9;&#x9;&#x9;/&gt;&#xA;&#x9;&#x9;&lt;/div&gt;&#xA;&#xA;&#x9;&#x9;&lt;div&gt;&#xA;&#x9;&#x9;&#x9;&#xA;&#x9;&#x9;&#x9;&#x9;&lt;label for=&#34;email&#34;&gt;Your Email&lt;/label&gt;&#xA;&#x9;&#x9;&#x9;&#xA;&#x9;&#x9;&#x9;&lt;input&#xA;&#x9;&#x9;&#x9;&#x9;class=&#34;email&#34; type=&#34;email&#34;&#xA;&#x9;&#x9;&#x9;&#x9;name=&#34;email&#34; id=&#34;email&#34;&#xA;&#x9;&#x9;&#x9;&#x9;placeholder=&#34;Your Email&#34;&#xA;&#x9;&#x9;&#x9;&#x9;autocomplete=&#34;email&#34;&#xA;&#x9;&#x9;&#x9;&#x9;title=&#34;Please let us know how we can get back to you.&#34;&#xA;&#x9;&#x9;&#x9;&#x9;required&#xA;&#x9;&#x9;&#x9;/&gt;&#xA;&#x9;&#x9;&lt;/div&gt;&#xA;&#xA;&#x9;&#x9;&lt;div&gt;&#xA;&#x9;&#x9;&#x9;&lt;textarea&#xA;&#x9;&#x9;&#x9;&#x9;name=&#34;message&#34; id=&#34;message&#34;&#xA;&#x9;&#x9;&#x9;&#x9;cols=&#34;100&#34; rows=&#34;5&#34;&#xA;&#x9;&#x9;&#x9;&#x9;placeholder=&#34;What is your question?&#34;&#xA;&#x9;&#x9;&#x9;&#x9;title=&#34;What would you like to tell us?&#34;&#xA;&#x9;&#x9;&#x9;&#x9;required&#xA;&#x9;&#x9;&#x9;&gt;&lt;/textarea&gt;&#xA;&#x9;&#x9;&lt;/div&gt;&#xA;&#xA;&#x9;&#x9;&lt;input&#xA;&#x9;&#x9;&#x9;class=&#34;button&#34; type=&#34;submit&#34;&#xA;&#x9;&#x9;&#x9;value=&#34;Send&#34;&#xA;&#x9;&#x9;/&gt;&#xA;&#x9;&#xA;&lt;/form&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://example.org/another-form/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://example.org/another-form/</guid>
+				<description>&lt;p&gt;A form where we provided the inner.&lt;/p&gt;&#xA;&lt;form&#xA;&#x9;action=&#34;https://formspree.io/f/mbjbpnll&#34;&#xA;&#x9;method=&#34;POST&#34;&#xA;&gt;&#xA;&#xA;&#x9;&#xA;&#x9;&lt;input type=&#34;hidden&#34; name=&#34;page&#34; value=&#34;https://example.org/another-form/&#34;&gt;&#xA;&#xA;&#x9;&#xA;&#x9;&#xA;&#xA;&#x9;&#xA;&#x9;&lt;input type=&#34;text&#34; name=&#34;_gotcha&#34; style=&#34;display:none&#34;&gt;&#xA;&#xA;&#x9;&#xA;&#x9;&#x9;&#xA;&#x9;&#x9;&#xA;&#xA;&#x9;&#x9;&#xA;&#x9;&#x9;&#xA;&#xA;&#x9;&#x9;&#xA;&#x9;&#x9;&lt;div&gt;&#xA;&#x9;&lt;label for=&#34;name&#34;&gt;Your Name&lt;/label&gt;&#xA;&#x9;&lt;input class=&#34;text&#34; type=&#34;text&#34; name=&#34;name&#34; id=&#34;name&#34; placeholder=&#34;Your Name&#34; autocomplete=&#34;given-name&#34; title=&#34;How should we address you?&#34;&gt;&#xA;&lt;/div&gt;&#xA;&#xA;&lt;div&gt;&#xA;&#x9;&lt;label for=&#34;email&#34;&gt;Your Email&lt;/label&gt;&#xA;&#x9;&lt;input class=&#34;email&#34; type=&#34;email&#34; name=&#34;email&#34; id=&#34;email&#34; placeholder=&#34;Your Email&#34; autocomplete=&#34;email&#34; title=&#34;Please let us know how we can get back to you.&#34; required=&#34;&#34;&gt;&#xA;&lt;/div&gt;&#xA;&#xA;&lt;div&gt;&#xA;&#x9;&lt;textarea name=&#34;message&#34; id=&#34;message&#34; cols=&#34;100&#34; rows=&#34;5&#34; placeholder=&#34;Let us know what you think&#34; title=&#34;What would you like to tell us?&#34; required=&#34;&#34;&gt;&lt;/textarea&gt;&#xA;&lt;/div&gt;&#xA;&#xA;&lt;input class=&#34;button&#34; type=&#34;submit&#34; value=&#34;Send&#34;&gt;&#xA;&#x9;&#xA;&lt;/form&gt;</description>
+			</item>
+	</channel>
+</rss>
