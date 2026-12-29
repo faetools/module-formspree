@@ -3,6 +3,48 @@
 
 [![Template Reference](https://img.shields.io/badge/reference-templates-blue)](docs/reference.md) ![Template Coverage](https://img.shields.io/badge/template_coverage-100%25-brightgreen)
 
+<h3 align="center">Contact forms on a Hugo page, sent with Formspree</h3>
+
+A Hugo module with one shortcode, `formspree`, which puts a form on a page. What a visitor writes goes to [Formspree](https://formspree.io), which sends it on by email, so the site needs no server of its own. Along with the fields goes the address of the page and, on a site in several languages, the language. A hidden field catches spam bots.
+
+## Usage
+
+Import the module in the site's configuration:
+
+```yaml
+module:
+  imports:
+    - path: github.com/faetools/module-formspree
+```
+
+Then give the shortcode the ID of a form, the last part of its address on Formspree. By itself, it asks for a name, an email address and a message. Mind the slash at the end:
+
+```go-html-template
+{{< formspree abcdefgh />}}
+```
+
+The labels and placeholders of these fields can be changed:
+
+```go-html-template
+{{< formspree id=abcdefgh email-label="Your Email" message-placeholder="What is your question?" />}}
+```
+
+For other fields, write them as HTML between the tags. A code fence around them is left out, so that an editor can highlight them:
+
+````go-html-template
+{{< formspree abcdefgh >}}
+
+```html
+<label>Your email: <input type="email" name="email" required></label>
+<label>Your question: <textarea name="question" required></textarea></label>
+<button type="submit">Send</button>
+```
+
+{{< /formspree >}}
+````
+
+The module has no styles for the form. [`example scss/main.scss`](example%20scss/main.scss) has some to start from.
+
 ## Additional Information
 
 - [**Template Reference**](docs/reference.md): the partials, shortcodes and render hooks, as their contracts document them.
